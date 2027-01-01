@@ -14,7 +14,7 @@ packer {
       # artifact cleanup could crash the RPC boundary and surface a panic
       # instead of the real error, which the retry loop in build-templates.yml
       # classifies by grepping the tail of the Packer log.
-      version = "~> 2.3.0"
+      version = "~> 2.5.0"
       source  = "github.com/vmware/vsphere"
     }
   }
