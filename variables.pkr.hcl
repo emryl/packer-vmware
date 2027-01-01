@@ -238,19 +238,19 @@ variable "admin_github_user" {
 variable "timezone" {
   type        = string
   description = "Timezone to configure in the installed OS (e.g. Europe/London, America/New_York)"
-  default     = "Europe/London"
+  default     = "Europe/Stockholm"
 }
 
 variable "locale" {
   type        = string
   description = "System locale (LANG / LC_*) — e.g. en_GB.UTF-8, en_US.UTF-8, de_DE.UTF-8. Must be a locale Ubuntu's autoinstall accepts; check `locale -a` on any Ubuntu host for valid values."
-  default     = "en_GB.UTF-8"
+  default     = "en_US.UTF-8"
 }
 
 variable "keyboard_layout" {
   type        = string
   description = "Keyboard layout code — e.g. `gb`, `us`, `de`, `fr`. Matches subiquity's `keyboard.layout` field; see `localectl list-keymaps` for valid values."
-  default     = "gb"
+  default     = "se"
 }
 
 # =============================================================================
