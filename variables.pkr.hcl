@@ -204,14 +204,14 @@ variable "desktop_disk_gb" {
 
 variable "vm_hardware_version" {
   type        = number
-  description = "VMware hardware version. 19 = vSphere 7.0 U2, 20 = vSphere 8.0, 21 = vSphere 8.0 U2"
-  default     = 21
+  description = "VMware hardware version. 15 = vSphere 6.7U3, 19 = vSphere 7.0 U2, 20 = vSphere 8.0, 21 = vSphere 8.0 U2"
+  default     = 15
 
   # Only the documented, tested hardware versions are supported. A typo (e.g.
   # 12 or 210) would otherwise reach the builder and fail deep in the clone.
   validation {
-    condition     = contains([19, 20, 21], var.vm_hardware_version)
-    error_message = "The vm_hardware_version must be one of 19 (vSphere 7.0 U2), 20 (vSphere 8.0), or 21 (vSphere 8.0 U2)."
+    condition     = contains([15, 19, 20, 21], var.vm_hardware_version)
+    error_message = "The vm_hardware_version must be one of 15 (vSphere 6.7 U3), 19 (vSphere 7.0 U2), 20 (vSphere 8.0), or 21 (vSphere 8.0 U2)."
   }
 }
 
