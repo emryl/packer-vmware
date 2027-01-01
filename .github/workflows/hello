@@ -1,0 +1,15 @@
+name: Hello runner
+
+on: workflow_dispatch
+
+jobs:
+  hello:
+    runs-on: [self-hosted, linux, dcHomy]
+    steps:
+      - name: Say where this job ran
+        run: |
+          echo "Runner name: $RUNNER_NAME"
+          echo "Machine: $(hostname)"
+          echo "User: $(whoami)"
+          echo "Work folder: $GITHUB_WORKSPACE"
+          uname -srm
